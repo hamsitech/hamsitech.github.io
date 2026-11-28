@@ -1,6 +1,6 @@
 # Hamsi Tech website
 
-Static site served by GitHub Pages at https://hamsitech.github.io/.
+Static site served by GitHub Pages at https://hamsi.tech/ (custom domain set in `CNAME`; DNS is on Cloudflare).
 
 ```
 index.html            Studio home: list of games and contact
@@ -16,6 +16,6 @@ assets/fonts/         Caveat font (SIL Open Font License, see OFL.txt)
 
 1. Copy `zup/` to `<game>/` and replace the icon, texts and privacy policy.
 2. Add a card for it to the list in `index.html`.
-3. Link `https://hamsitech.github.io/<game>/privacy/` from the app and the store listing.
+3. Link `https://hamsi.tech/<game>/privacy/` from the app and the store listing.
 
-Store and app links use these `github.io` addresses. If the site later moves to a custom domain, GitHub redirects the old addresses to it.
+Old `hamsitech.github.io` addresses redirect to `hamsi.tech`.
