@@ -10,6 +10,7 @@ assets/fonts/         Caveat font (SIL Open Font License, see OFL.txt)
 <game>/icon.png       Game icon, 256 × 256
 <game>/privacy/       Game privacy policy (linked from the app and the store listing)
 404.html              Not found page
+app-ads.txt           Authorised ad sellers (AdMob publisher ID), read by ad networks
 ```
 
 ## Adding a game
