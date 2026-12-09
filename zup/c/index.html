@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zup challenge · Hamsi Tech</title>
+<link rel="icon" href="/zup/icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.code { font: 700 clamp(22px, 7vw, 40px)/1.2 ui-monospace, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 2px; white-space: nowrap; margin: 12px 0; }
+.copy { font: inherit; padding: 8px 18px; border: 2px solid var(--ink); border-radius: 12px; background: var(--paper); cursor: pointer; }
+.copied { color: var(--grey); margin-left: 8px; }
+.store { font-size: 20px; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+<nav class="crumbs"><a href="/">Hamsi Tech</a> › <a href="/zup/">Zup</a> · <a href="#en">English</a> · <a href="#tr">Türkçe</a></nav>
+
+<section id="en" lang="en">
+<h1>A Zup challenge</h1>
+<p class="has-code">A friend wants you to climb their page in Zup and beat their score. Their code:</p>
+<p class="code has-code" data-code></p>
+<p class="has-code"><button type="button" class="copy" data-copy>Copy the code</button><span class="copied" data-copied hidden>Copied!</span></p>
+<p class="no-code" hidden>Zup is a one-button wall-jump game by Hamsi Tech. A friend's challenge link brings you here with their code.</p>
+<p><a class="store" href="https://play.google.com/store/apps/details?id=tech.hamsi.zup">Get Zup on Google Play</a></p>
+<p class="has-code">Then open Zup, tap the mode button under the gear and choose <strong>Play a friend's code</strong>. If you copy the code first, Zup fills it in for you.</p>
+</section>
+
+<hr>
+
+<section id="tr" lang="tr">
+<h1>Bir Zup meydan okuması</h1>
+<p class="has-code">Bir arkadaşın, Zup'ta onun sayfasına tırmanıp puanını geçmeni istiyor. Kodu:</p>
+<p class="code has-code" data-code></p>
+<p class="has-code"><button type="button" class="copy" data-copy>Kodu kopyala</button><span class="copied" data-copied hidden>Kopyalandı!</span></p>
+<p class="no-code" hidden>Zup, Hamsi Tech'in tek tuşla oynanan duvar zıplama oyunudur. Arkadaşının meydan okuma bağlantısı seni onun koduyla buraya getirir.</p>
+<p><a class="store" href="https://play.google.com/store/apps/details?id=tech.hamsi.zup&amp;hl=tr">Zup'u Google Play'den indir</a></p>
+<p class="has-code">Sonra Zup'u aç, dişlinin altındaki mod düğmesine dokun ve <strong>Arkadaşının kodunu oyna</strong>'yı seç. Kodu önce kopyalarsan Zup onu senin yerine doldurur.</p>
+</section>
+</main>
+<script>
+(function () {
+  var code = (new URLSearchParams(location.search).get("k") || "").toUpperCase().replace(/[^0-9A-Z]/g, "");
+  var valid = code.length === 12;
+  var pretty = valid ? code.slice(0, 4) + "-" + code.slice(4, 8) + "-" + code.slice(8) : "";
+  document.querySelectorAll("[data-code]").forEach(function (el) { el.textContent = pretty; });
+  document.querySelectorAll(".has-code").forEach(function (el) { el.hidden = !valid; });
+  document.querySelectorAll(".no-code").forEach(function (el) { el.hidden = valid; });
+  document.querySelectorAll("[data-copy]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      navigator.clipboard.writeText(pretty).then(function () {
+        document.querySelectorAll("[data-copied]").forEach(function (el) { el.hidden = false; });
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

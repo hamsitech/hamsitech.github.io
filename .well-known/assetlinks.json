@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tech.hamsi.zup",
+      "sha256_cert_fingerprints": [
+        "24:BF:81:64:FA:34:9C:DD:CA:67:FE:08:28:C7:89:04:D5:08:B5:A3:E8:DB:C9:40:16:B7:70:EC:6C:36:D1:31",
+        "B8:6E:CC:12:AF:57:A8:BF:33:CB:B5:7F:D7:6E:9E:C9:F8:12:47:61:B3:5C:AE:29:9C:3F:C9:F7:92:C9:77:33",
+        "30:3B:7A:14:A2:02:A4:F4:1F:92:0B:8D:19:1C:77:57:77:50:4F:0B:C5:67:12:F2:6C:AE:3A:4A:2F:2D:04:01"
+      ]
+    }
+  }
+]
