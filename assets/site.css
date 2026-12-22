@@ -41,6 +41,7 @@ h1, h2, h3, .hand {
 }
 
 h1 { font-size: 64px; margin: 8px 0 4px; }
+h1, h2 { hyphens: auto; overflow-wrap: break-word; }
 h2 { font-size: 34px; margin: 32px 0 8px; }
 h3 { font-size: 28px; margin: 0; }
 
@@ -52,6 +53,13 @@ a { color: var(--link); }
 
 .crumbs { font-size: 15px; margin-bottom: 8px; }
 .crumbs a { margin-right: 8px; }
+
+.languages { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 15px; margin-bottom: 20px; }
+.languages a[aria-current] { color: var(--ink); font-weight: 700; text-decoration: none; }
+
+section[lang] + section[lang] { border-top: 3px dashed var(--rule); margin-top: 44px; padding-top: 20px; }
+.one-language section[lang] { scroll-margin-top: 100vh; }
+.one-language section[lang] + section[lang] { border: none; margin-top: 0; padding-top: 0; }
 
 .games {
   display: grid;
@@ -113,6 +121,6 @@ footer { margin-top: 48px; color: var(--grey); font-size: 15px; }
       linear-gradient(90deg, transparent 27px, var(--margin) 27px, var(--margin) 29px, transparent 29px),
       repeating-linear-gradient(180deg, transparent 0, transparent 35px, var(--rule) 35px, var(--rule) 36px);
   }
-  h1 { font-size: 52px; }
+  h1 { font-size: clamp(36px, 11vw, 52px); }
   .game-head img { width: 88px; height: 88px; }
 }
